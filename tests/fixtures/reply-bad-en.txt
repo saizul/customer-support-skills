@@ -1,0 +1,2 @@
+As per policy, your order {order_id} was shipped. You should have checked the tracking page!!!
+We will refund you the full amount and our team will contact you soon. This is NOT our problem.

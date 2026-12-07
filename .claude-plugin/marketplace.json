@@ -1,0 +1,41 @@
+{
+  "name": "customer-support-skills",
+  "description": "Agent Skills for customer support teams: brand-voice replies in Bangla and English, ticket triage and priority, macro library builder, refund and return policy answers, escalation summaries and CSAT/NPS feedback theme analysis.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://saizul.com/"
+  },
+  "plugins": [
+    {
+      "name": "customer-support-skills",
+      "source": "./",
+      "description": "Agent Skills that help Claude Code and Codex run customer support: draft and lint replies in your brand voice in Bangla script and English, triage a tickets CSV into categories and P1-P4 priorities with SLA due times, build and validate a bilingual macro (canned response) library, answer refund, return and exchange questions strictly from the written policy with an eligibility calculator, write escalation handoff summaries, and analyse CSAT or NPS feedback CSVs into themes with example quotes and weekly trends. Nothing is sent to customers without your confirmation.",
+      "category": "productivity",
+      "tags": [
+        "customer-support",
+        "customer-service",
+        "helpdesk",
+        "ticket-triage",
+        "macros",
+        "canned-responses",
+        "refunds",
+        "escalation",
+        "csat",
+        "nps",
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "bangla",
+        "bangladesh"
+      ],
+      "skills": [
+        "./skills/support-reply-drafting",
+        "./skills/support-ticket-triage",
+        "./skills/support-macro-library",
+        "./skills/support-refund-policy-answers",
+        "./skills/support-escalation-summary",
+        "./skills/support-csat-themes"
+      ]
+    }
+  ]
+}

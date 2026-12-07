@@ -1,0 +1,7 @@
+id,title,language,body,tags
+refund-status-en,Refund status,en,"Hi {customer_name}, your refund of {{refund_amount}} is processing. Regards, {{agent_name}}",refund
+refund-status-en,Refund status,en,"Hi {{customer_name}}, your refund is processing. Regards, {{agent_name}}",refund
+cod-bn,ক্যাশ অন ডেলিভারি,bn,"Hi {{customer_name}}, cash on delivery is available in Dhaka.",cod
+wrong-item-en,Wrong item,en,"Hi {{customer_name}}, sorry we sent the wrong item. A pickup is booked for {{date}}. Regards, {{agent_name}}",returns
+wrong-item-2-en,Wrong item again,en,"Hi {{customer_name}}, sorry we sent the wrong item. A pickup is booked for {{date}}. Regards, {{agent_name}}!",returns
+empty-en,,en,,misc
